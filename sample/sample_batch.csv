@@ -1,0 +1,6 @@
+Type,Air_temperature,Process_temperature,Rotational_speed,Torque,Tool_wear
+1,300,310,1500,40,50
+2,301,311,1350,65,120
+0,303,313,1180,75,220
+1,299,309,1700,30,20
+2,302,312,1250,70,180
